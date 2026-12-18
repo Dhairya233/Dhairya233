@@ -15,14 +15,14 @@ Computer vision, full-stack and ML projects that I test and explain honestly.
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/board-dark-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/board-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/board-dark.svg">
-  <img src="assets/board-light.svg" alt="Contributions by weekday over the last year: Sun 11, Mon 46, Tue 24, Wed 35, Thu 17, Fri 32, Sat 8" width="720">
+  <img src="assets/board-light.svg" alt="Contributions by weekday over the last year: Sun 17, Mon 49, Tue 26, Wed 37, Thu 26, Fri 36, Sat 16" width="720">
 </picture>
 
-<sub>A Galton board of my last year: each dot is a share of my 173 contributions, falling through the pegs and landing in its real weekday. Busiest day: Monday.<br>The stacks are real data from the GitHub API; the falling path is random. Rebuilt daily.</sub>
+<sub>A Galton board of my last year: each dot is a share of my 207 contributions, falling through the pegs and landing in its real weekday. Busiest day: Monday.<br>The stacks are real data from the GitHub API; the falling path is random. Rebuilt daily.</sub>
 
 </div>
 
-<div align="center"><sub>2 followers · 7 public repositories · 7 stars received</sub></div>
+<div align="center"><sub>2 followers · 15 public repositories · 7 stars received</sub></div>
 
 ## About
 
@@ -95,7 +95,7 @@ Results, decisions and honest limits for each are on the [portfolio site](https:
   <img src="assets/languages-light.svg" alt="Bar chart of the languages across my public repositories, by share of code bytes" width="720">
 </picture>
 
-<sub>7 public repositories · 7 stars · language share is by code bytes across my public, non-fork repositories, computed by [`scripts/build-readme.mjs`](scripts/build-readme.mjs) from the GitHub API. Bytes measure volume, not skill.</sub>
+<sub>15 public repositories · 7 stars · language share is by code bytes across my public, non-fork repositories, computed by [`scripts/build-readme.mjs`](scripts/build-readme.mjs) from the GitHub API. Bytes measure volume, not skill.</sub>
 
 <details>
 <summary>whoami</summary>
