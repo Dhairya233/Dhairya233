@@ -80,7 +80,7 @@ for (const [i, level] of data.levels.entries()) {
   for (const [n, p] of level.projects.entries()) {
     const open = await isPublic(p.repo), file = `assets/stage-${i + 1}-${n + 1}.svg`;
     writeFileSync(here(file), cardSvg(p, `${i + 1}-${n + 1}`, COLORS[i % 3], open ? `github.com/${p.repo}` : ""));
-    const img = `<img src="${file}" alt="${esc(p.name + ". " + p.proof)}" width="720">`;
+    const img = `<img src="${file}" alt="${esc(p.name + ". " + p.proof)}" width="540">`;
     cards.push(open ? `<a href="https://github.com/${p.repo}">${img}</a>` : img);
   }
   levels.push(`<details${i === 0 ? " open" : ""}>\n<summary><h3>LEVEL ${i + 1} · ${level.name} (${level.projects.length} stages)</h3></summary>\n\n<div align="center">\n\n${cards.join("\n\n")}\n\n</div>\n</details>`);
