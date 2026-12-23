@@ -1,79 +1,16 @@
-{
-  "name": "Dhairya",
-  "intro": "B.Tech Computer Science and Engineering student at Ahmedabad University. I build computer-vision, full-stack and ML projects that I test and explain honestly.",
-  "now": [
-    "Strengthening data structures and algorithms and my computer-science fundamentals.",
-    "Research intern at the Institute of Manufacturing and Economy, Ahmedabad University.",
-    "Looking to do research with a professor."
-  ],
-  "site": "https://dhairya233.github.io/",
-  "linkedin": "https://www.linkedin.com/in/dhairyagshah233",
-  "email": "dhairyagshah233@gmail.com",
-  "research": {
-    "title": "Textiles: Growing in Scale, Losing Relative Ground",
-    "url": "https://ahduni.edu.in/academics/schools-centres/the-institute-of-manufacturing-and-economy/insights/textiles-growing-in-scale-losing-relative-ground/",
-    "note": "Sector snapshot from the Institute of Manufacturing and Economy. I did the primary research."
-  },
-  "featured": [
-    {
-      "repo": "Dhairya233/GestureOS",
-      "name": "GestureOS",
-      "id": "gestureos",
-      "pitch": "Control a Windows PC with your bare hands through a webcam.",
-      "stack": "Python, MediaPipe, OpenCV, CustomTkinter",
-      "highlights": [
-        "Turns hand tracking (21 landmarks per hand) into mouse, scroll, media, drawing and app-launch control.",
-        "Starts disarmed. A two-palm hold arms it, and one gateway releases held keys when it disarms.",
-        "630 automated tests drive the real engine with generated hands and a fake input backend, so it is tested without a camera."
-      ]
-    },
-    {
-      "repo": "Dhairya233/life-rpg-protocol",
-      "name": "Life-RPG Protocol",
-      "id": "life-rpg",
-      "pitch": "A gamified productivity app where focus sessions and peer-reviewed proof of work earn XP.",
-      "stack": "Next.js 14, TypeScript, Supabase, PostgreSQL",
-      "live": "https://life-rpg-protocol.vercel.app/login",
-      "highlights": [
-        "Audited my own database and found users could edit their own Aura, XP and role.",
-        "Fixed it with column-level grants, a revoked function right, and identity taken from auth.uid().",
-        "44 attack checks failed on the old schema; about 260 database checks pass now, including a two-session race test."
-      ]
-    },
-    {
-      "repo": "Dhairya233/browser-arcade",
-      "name": "Browser Arcade",
-      "id": "browser-arcade",
-      "pitch": "Two multiplayer board games, Shadow Hunt and Game of Trades, playable on one screen or online.",
-      "stack": "JavaScript, WebRTC, PeerJS",
-      "live": "https://dhairya233.github.io/browser-arcade/",
-      "highlights": [
-        "Found that 26 of 26 state snapshots exposed the hidden player's position, then fixed it with per-seat views and host validation.",
-        "A test reads every message sent to every non-hidden seat across a whole online game.",
-        "135 tests run on every push with GitHub Actions."
-      ]
-    },
-    {
-      "repo": "Dhairya233/Textile-Defect-ML-Model",
-      "name": "Textile Defect ML Model",
-      "id": "fabric-defect",
-      "pitch": "A leak-aware study of how much your data split changes a fabric-defect detector's results.",
-      "stack": "Python, scikit-learn, scikit-image",
-      "live": "https://dhairya233.github.io/Textile-Defect-ML-Model/",
-      "liveLabel": "Results explorer",
-      "highlights": [
-        "On the public AITEX dataset (245 strips, 7 fabrics), a random split overstated random-forest patch-level average precision by 0.44 against splitting by strip.",
-        "With a whole fabric held out, every method scored close to chance.",
-        "Intervals come from 1,000 bootstrap resamples over strips; 75 tests pass."
-      ]
-    }
-  ],
-  "headline": "Computer vision, full-stack and ML projects that I test and explain honestly.",
-  "about": "I'm a third-year B.Tech Computer Science and Engineering student at Ahmedabad University. I like problems where the honest answer takes some measuring: how well does a model really work, where could a system leak, what does the evidence say. My habit is to write the test, or the attack, before I trust the thing.",
-  "github": "Dhairya233",
-  "skills": {
-    "Used in projects": "Python, JavaScript, TypeScript, SQL, MediaPipe, OpenCV, scikit-learn, NumPy, pandas, Next.js, Supabase, WebRTC, pytest, GitHub Actions",
-    "Learning": "Data structures and algorithms, C++, data engineering"
-  },
-  "spoken": "English, Hindi, Gujarati"
-}
+{"github":"Dhairya233","checks":"1,200+","links":["https://dhairya233.github.io","https://www.linkedin.com/in/dhairyagshah233","mailto:dhairyagshah233@gmail.com","https://leetcode.com/u/Dhairya_233/","https://codeforces.com/profile/Dhairya_Shah_23"],
+"levels":[{"name":"Machine Learning","projects":[
+{"repo":"Dhairya233/GestureOS","name":"GestureOS: control a Windows computer with your hands","proof":"630 automated tests use computer-made hands.","stack":"Python, MediaPipe, OpenCV, CustomTkinter, pytest"},
+{"repo":"Dhairya233/fabric-defect-anomaly-detection","name":"Fabric Defect Detection: checking if model scores can be trusted","proof":"Mixing pieces of one strip into both training and testing raised precision by a false 0.44, and by 0.64 against a fabric never seen before.","stack":"Python, scikit-learn, scikit-image, NumPy, pandas"},
+{"repo":"Dhairya233/rag-notes-qa","name":"RAG Notes Q&A: answers from your own notes","proof":"On a small set of 28 questions and 12 notes, the right note came first 96% of the time and was in the top 3 every time.","stack":"Python, NumPy"}]},
+{"name":"Web and Full-Stack","projects":[
+{"repo":"Dhairya233/life-rpg-protocol","name":"Life-RPG Protocol: a study app that works like a game","proof":"44 attack checks failed before the fix, and about 260 database checks pass after it.","stack":"Next.js 14, TypeScript, Supabase (PostgreSQL), Tailwind"},
+{"repo":"Dhairya233/browser-arcade","name":"Browser Arcade: 2 online board games","proof":"In my first version, 26 of 26 game updates that should hide a player’s position revealed it.","stack":"JavaScript, WebRTC, PeerJS, Node.js"},
+{"repo":"Dhairya233/mern-task-board","name":"MERN Task Board: a secure to-do list website","proof":"42 tests (22 server, 15 screen, 5 MongoDB).","stack":"MongoDB, Express, React, Node.js, Docker Compose"}]},
+{"name":"Systems, Security and Database","projects":[
+{"repo":"Dhairya233/network-protocols-python","name":"Networking from Scratch: file transfer and chat","proof":"Rebuilt reliable delivery on UDP and tested it with 25% lost and 10% damaged packets.","stack":"Python sockets, no networking libraries"},
+{"repo":"Dhairya233/os-concepts-cpp","name":"Operating System Concepts","proof":"Added 5 bugs on purpose, and the tests caught all 5.","stack":"C++17, Make, no libraries"},
+{"repo":"Dhairya233/security-lab-python","name":"Security Lab: how attacks work and how to stop them","proof":"5 SQL injection attacks fail against the fixed code.","stack":"Python standard library, SQLite"},
+{"repo":"Dhairya233/sql-analytics-lab","name":"SQL Analytics Lab: business questions with data","proof":"Compared every query with a separate Python answer on 5 datasets.","stack":"SQL, SQLite, Python"},
+{"repo":"Dhairya233/system-design-notes","name":"System Design Notes: how large apps are planned","proof":"Adding a 6th server moved only 15.6% of keys, compared with 83% with the simple method.","stack":"Python, caching, rate limiting, consistent hashing"},
+{"repo":"Dhairya233/java-bank-ledger","name":"Java Bank Ledger: a safe mini bank","proof":"Ran 40,000 random transfers using 8 threads and 5 accounts, and the total stayed the same.","stack":"Java 17 and 21, OOP, multithreading"}]}]}
