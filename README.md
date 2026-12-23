@@ -10,68 +10,55 @@
 
 </div>
 
+<details>
+<summary><h2>▶&nbsp; <kbd>&nbsp;START GAME&nbsp;</kbd>&nbsp; click here</h2></summary>
+
 <details open>
-<summary><b>LEVEL 1 · Machine Learning (3)</b></summary>
-<br>
+<summary><h3>LEVEL 1 · Machine Learning (3 stages)</h3></summary>
 
-**GestureOS: control a Windows computer with your hands**  
-630 automated tests use computer-made hands.  
-<sub>Python, MediaPipe, OpenCV, CustomTkinter, pytest</sub> · [github.com/Dhairya233/GestureOS](https://github.com/Dhairya233/GestureOS)
+<div align="center">
 
-**Fabric Defect Detection: checking if model scores can be trusted**  
-Mixing pieces of one strip into both training and testing raised precision by a false 0.44, and by 0.64 against a fabric never seen before.  
-<sub>Python, scikit-learn, scikit-image, NumPy, pandas</sub> · [github.com/Dhairya233/fabric-defect-anomaly-detection](https://github.com/Dhairya233/fabric-defect-anomaly-detection)
+<a href="https://github.com/Dhairya233/GestureOS"><img src="assets/stage-1-1.svg" alt="GestureOS: control a Windows computer with your hands. 630 automated tests use computer-made hands." width="720"></a>
 
-**RAG Notes Q&A: answers from your own notes**  
-On a small set of 28 questions and 12 notes, the right note came first 96% of the time and was in the top 3 every time.  
-<sub>Python, NumPy</sub> · [github.com/Dhairya233/rag-notes-qa](https://github.com/Dhairya233/rag-notes-qa)
+<a href="https://github.com/Dhairya233/fabric-defect-anomaly-detection"><img src="assets/stage-1-2.svg" alt="Fabric Defect Detection: checking if model scores can be trusted. Mixing pieces of one strip into both training and testing raised precision by a false 0.44, and by 0.64 against a fabric never seen before." width="720"></a>
 
+<a href="https://github.com/Dhairya233/rag-notes-qa"><img src="assets/stage-1-3.svg" alt="RAG Notes Q&amp;A: answers from your own notes. On a small set of 28 questions and 12 notes, the right note came first 96% of the time and was in the top 3 every time." width="720"></a>
+
+</div>
 </details>
 
 <details>
-<summary><b>LEVEL 2 · Web and Full-Stack (3)</b></summary>
-<br>
+<summary><h3>LEVEL 2 · Web and Full-Stack (3 stages)</h3></summary>
 
-**Life-RPG Protocol: a study app that works like a game**  
-44 attack checks failed before the fix, and about 260 database checks pass after it.  
-<sub>Next.js 14, TypeScript, Supabase (PostgreSQL), Tailwind</sub> · [github.com/Dhairya233/life-rpg-protocol](https://github.com/Dhairya233/life-rpg-protocol)
+<div align="center">
 
-**Browser Arcade: 2 online board games**  
-In my first version, 26 of 26 game updates that should hide a player’s position revealed it.  
-<sub>JavaScript, WebRTC, PeerJS, Node.js</sub> · [github.com/Dhairya233/browser-arcade](https://github.com/Dhairya233/browser-arcade)
+<a href="https://github.com/Dhairya233/life-rpg-protocol"><img src="assets/stage-2-1.svg" alt="Life-RPG Protocol: a study app that works like a game. 44 attack checks failed before the fix, and about 260 database checks pass after it." width="720"></a>
 
-**MERN Task Board: a secure to-do list website**  
-42 tests (22 server, 15 screen, 5 MongoDB).  
-<sub>MongoDB, Express, React, Node.js, Docker Compose</sub> · [github.com/Dhairya233/mern-task-board](https://github.com/Dhairya233/mern-task-board)
+<a href="https://github.com/Dhairya233/browser-arcade"><img src="assets/stage-2-2.svg" alt="Browser Arcade: 2 online board games. In my first version, 26 of 26 game updates that should hide a player’s position revealed it." width="720"></a>
 
+<a href="https://github.com/Dhairya233/mern-task-board"><img src="assets/stage-2-3.svg" alt="MERN Task Board: a secure to-do list website. 42 tests (22 server, 15 screen, 5 MongoDB)." width="720"></a>
+
+</div>
 </details>
 
 <details>
-<summary><b>LEVEL 3 · Systems, Security and Database (6)</b></summary>
-<br>
+<summary><h3>LEVEL 3 · Systems, Security and Database (6 stages)</h3></summary>
 
-**Networking from Scratch: file transfer and chat**  
-Rebuilt reliable delivery on UDP and tested it with 25% lost and 10% damaged packets.  
-<sub>Python sockets, no networking libraries</sub> · [github.com/Dhairya233/network-protocols-python](https://github.com/Dhairya233/network-protocols-python)
+<div align="center">
 
-**Operating System Concepts**  
-Added 5 bugs on purpose, and the tests caught all 5.  
-<sub>C++17, Make, no libraries</sub> · [github.com/Dhairya233/os-concepts-cpp](https://github.com/Dhairya233/os-concepts-cpp)
+<a href="https://github.com/Dhairya233/network-protocols-python"><img src="assets/stage-3-1.svg" alt="Networking from Scratch: file transfer and chat. Rebuilt reliable delivery on UDP and tested it with 25% lost and 10% damaged packets." width="720"></a>
 
-**Security Lab: how attacks work and how to stop them**  
-5 SQL injection attacks fail against the fixed code.  
-<sub>Python standard library, SQLite</sub> · [github.com/Dhairya233/security-lab-python](https://github.com/Dhairya233/security-lab-python)
+<a href="https://github.com/Dhairya233/os-concepts-cpp"><img src="assets/stage-3-2.svg" alt="Operating System Concepts. Added 5 bugs on purpose, and the tests caught all 5." width="720"></a>
 
-**SQL Analytics Lab: business questions with data**  
-Compared every query with a separate Python answer on 5 datasets.  
-<sub>SQL, SQLite, Python</sub> · [github.com/Dhairya233/sql-analytics-lab](https://github.com/Dhairya233/sql-analytics-lab)
+<a href="https://github.com/Dhairya233/security-lab-python"><img src="assets/stage-3-3.svg" alt="Security Lab: how attacks work and how to stop them. 5 SQL injection attacks fail against the fixed code." width="720"></a>
 
-**System Design Notes: how large apps are planned**  
-Adding a 6th server moved only 15.6% of keys, compared with 83% with the simple method.  
-<sub>Python, caching, rate limiting, consistent hashing</sub> · [github.com/Dhairya233/system-design-notes](https://github.com/Dhairya233/system-design-notes)
+<a href="https://github.com/Dhairya233/sql-analytics-lab"><img src="assets/stage-3-4.svg" alt="SQL Analytics Lab: business questions with data. Compared every query with a separate Python answer on 5 datasets." width="720"></a>
 
-**Java Bank Ledger: a safe mini bank**  
-Ran 40,000 random transfers using 8 threads and 5 accounts, and the total stayed the same.  
-<sub>Java 17 and 21, OOP, multithreading</sub> · [github.com/Dhairya233/java-bank-ledger](https://github.com/Dhairya233/java-bank-ledger)
+<a href="https://github.com/Dhairya233/system-design-notes"><img src="assets/stage-3-5.svg" alt="System Design Notes: how large apps are planned. Adding a 6th server moved only 15.6% of keys, compared with 83% with the simple method." width="720"></a>
+
+<a href="https://github.com/Dhairya233/java-bank-ledger"><img src="assets/stage-3-6.svg" alt="Java Bank Ledger: a safe mini bank. Ran 40,000 random transfers using 8 threads and 5 accounts, and the total stayed the same." width="720"></a>
+
+</div>
+</details>
 
 </details>

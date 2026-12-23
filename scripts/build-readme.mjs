@@ -53,19 +53,37 @@ function terminalSvg(lines, animated) {
 const count = data.levels.reduce((a, l) => a + l.projects.length, 0);
 const G = "#3fb950", Y = "#e3b341", T = "#e6edf3";
 const lines = [["dhairya@lab:~$ ./start_game", G, 20], ["I TEST IT BEFORE I TRUST IT.", T, 32], ["PLAYER  Dhairya Shah, CSE 3rd year", T, 20],
-  [`SCORE   ${count} projects, ${data.checks} tests and checks`, T, 20], ["LEVELS  ML, Web, Systems", Y, 20], ["PRESS START", G, 20]];
+  [`SCORE   ${count} projects, ${data.checks} tests and checks`, T, 20], ["LEVELS  ML, Web, Systems", Y, 20], ["PRESS START BELOW", G, 20]];
 mkdirSync(here("assets"), { recursive: true });
 writeFileSync(here("assets/terminal.svg"), terminalSvg(lines, true));
 writeFileSync(here("assets/terminal-still.svg"), terminalSvg(lines, false));
 
+// ---- one large stage card per project; the whole card links to the code ----
+const wrap = (t, n) => t.split(" ").reduce((a, w) => {
+  if (a.length && (a[a.length - 1] + " " + w).length <= n) a[a.length - 1] += " " + w; else a.push(w);
+  return a;
+}, []);
+const COLORS = ["#3fb950", "#7aa2ff", "#e3b341"];
+function cardSvg(p, stage, color, link) {
+  const [title, sub = ""] = p.name.split(": "), proof = wrap(p.proof, 50);
+  const top = sub ? 158 : 130, H = top + proof.length * 32 + 92;
+  const text = (x, y, size, fill, t, extra = "") => `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}"${extra}>${esc(t)}</text>`;
+  const body = text(36, 44, 18, color, "STAGE " + stage, ' font-weight="700"') + text(36, 88, 32, "#e6edf3", title, ' font-weight="700"') +
+    (sub ? text(36, 120, 19, "#9198a1", sub) : "") + proof.map((l, i) => text(36, top + i * 32, 22, "#e6edf3", l)).join("") +
+    text(36, H - 56, 17, "#9198a1", p.stack) + (link ? text(36, H - 24, 17, color, link + "  ▶") : "");
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 ${H}" width="720" role="img" aria-label="${esc(p.name)}" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace"><rect x="2" y="2" width="716" height="${H - 4}" rx="12" fill="#010409" stroke="${color}" stroke-width="2"/><rect x="2" y="18" width="10" height="${H - 36}" fill="${color}"/>${body}</svg>\n`;
+}
+
 const levels = [];
 for (const [i, level] of data.levels.entries()) {
-  const items = [];
-  for (const p of level.projects) {
-    const link = (await isPublic(p.repo)) ? `[github.com/${p.repo}](https://github.com/${p.repo})` : "";
-    items.push(`**${p.name}**  \n${p.proof}  \n<sub>${p.stack}</sub>${link ? " · " + link : ""}`);
+  const cards = [];
+  for (const [n, p] of level.projects.entries()) {
+    const open = await isPublic(p.repo), file = `assets/stage-${i + 1}-${n + 1}.svg`;
+    writeFileSync(here(file), cardSvg(p, `${i + 1}-${n + 1}`, COLORS[i % 3], open ? `github.com/${p.repo}` : ""));
+    const img = `<img src="${file}" alt="${esc(p.name + ". " + p.proof)}" width="720">`;
+    cards.push(open ? `<a href="https://github.com/${p.repo}">${img}</a>` : img);
   }
-  levels.push(`<details${i === 0 ? " open" : ""}>\n<summary><b>LEVEL ${i + 1} · ${level.name} (${level.projects.length})</b></summary>\n<br>\n\n${items.join("\n\n")}\n\n</details>`);
+  levels.push(`<details${i === 0 ? " open" : ""}>\n<summary><h3>LEVEL ${i + 1} · ${level.name} (${level.projects.length} stages)</h3></summary>\n\n<div align="center">\n\n${cards.join("\n\n")}\n\n</div>\n</details>`);
 }
 
 const picture = (name, alt) => `<picture>\n  <source media="(prefers-reduced-motion: reduce)" srcset="assets/${name}-still.svg">\n  <img src="assets/${name}.svg" alt="${alt}" width="720">\n</picture>`;
@@ -78,7 +96,12 @@ ${data.links.map((u) => `[${u.replace(/^(https:\/\/|mailto:)(www\.)?/, "")}](${u
 
 </div>
 
+<details>
+<summary><h2>▶&nbsp; <kbd>&nbsp;START GAME&nbsp;</kbd>&nbsp; click here</h2></summary>
+
 ${levels.join("\n\n")}
+
+</details>
 `;
 writeFileSync(here("README.md"), md);
 console.log("README.md written,", count, "projects");
